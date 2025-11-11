@@ -1,0 +1,71 @@
+.resume-container {
+  display: flex;
+  max-width: 1000px;
+  margin: 30px auto;
+  background: #fff;
+  border: 1px solid #ddd;
+}
+
+.sidebar {
+  width: 260px;
+  padding: 20px;
+  background: #f8f8f8;
+  text-align: center;
+  border-right: 1px solid #e6e6e6;
+}
+
+.resume-photo {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto 12px auto;
+  border: 3px solid #ccc;
+}
+
+.resume-name {
+  margin: 6px 0;
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.resume-role {
+  margin: 4px 0 12px 0;
+  font-size: 13px;
+  color: #555;
+}
+
+.resume-main {
+  flex: 1;
+  padding: 20px 30px;
+}
+
+.resume-section {
+  margin-bottom: 18px;
+}
+
+.resume-section h2 {
+  margin: 0 0 8px 0;
+  font-size: 16px;
+  color: #333;
+  border-bottom: 1px solid #e6e6e6;
+  padding-bottom: 6px;
+}
+
+.resume-section p {
+  margin: 6px 0;
+  line-height: 1.4;
+  font-size: 14px;
+  color: #333;
+}
+
+.resume-section ul {
+  margin: 8px 0 0 16px;
+  padding: 0;
+}
+
+.resume-section ul li {
+  margin-bottom: 6px;
+  font-size: 14px;
+}
